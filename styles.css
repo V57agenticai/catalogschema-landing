@@ -1011,6 +1011,7 @@
         }
 
         /* Modals */
+        .modal[hidden] { display: none !important; }
         .modal {
             position: fixed;
             inset: 0;
@@ -1035,7 +1036,7 @@
             flex-direction: column;
             width: 100%;
             max-width: 780px;
-            height: min(86vh, 820px);
+            height: auto;
             max-height: min(86vh, 820px);
             border: 1px solid var(--border-subtle);
             border-radius: 18px;
@@ -1079,8 +1080,9 @@
         .modal-close svg { width: 18px; height: 18px; }
 
         .modal-body {
-            flex: 1 1 auto;
+            flex: 0 1 auto;
             min-height: 0;
+            max-height: calc(min(86vh, 820px) - 100px);
             padding: 24px 28px 30px;
             overflow-y: scroll;
             overflow-x: hidden;
@@ -1218,9 +1220,10 @@
             .modal { padding: 12px; }
             .modal-header, .modal-body { padding-left: 20px; padding-right: 20px; }
             .modal-panel {
-                height: min(92vh, 820px);
+                height: auto;
                 max-height: min(92vh, 820px);
             }
+            .modal-body { max-height: calc(min(92vh, 820px) - 100px); }
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -1390,3 +1393,13 @@ html{scroll-behavior:smooth}body{color:var(--cs-ink);background:#fff} .site-head
         gap: 16px;
     }
 }
+
+
+/* Round 17: genuine, tightly framed product UI captures */
+.actual-feature-visual{display:flex;flex-direction:column;gap:12px;padding:14px;background:#f6f8f7;overflow:hidden}
+.actual-feature-visual figure{margin:0;min-width:0;background:#fff;border:1px solid #dfe7e3;border-radius:12px;overflow:hidden;box-shadow:0 5px 18px rgba(20,45,35,.06)}
+.actual-feature-visual img{display:block;width:100%;height:auto;max-height:310px;object-fit:contain;object-position:center;background:#fff}
+.actual-feature-visual figcaption{padding:9px 12px;color:#52615b;font-size:12px;line-height:1.45;border-top:1px solid #edf1ef}
+.actual-bulk-visual{justify-content:center}
+.actual-bulk-visual img{max-height:390px}
+@media(max-width:760px){.actual-feature-visual{padding:9px;gap:9px}.actual-feature-visual img{max-height:240px}.actual-bulk-visual img{max-height:290px}}

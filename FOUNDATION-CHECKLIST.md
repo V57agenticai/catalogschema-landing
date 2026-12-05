@@ -10,9 +10,7 @@
 ## Must be confirmed before public launch
 1. Replace every `href="#"` install action with the approved Shopify App Store listing URL.
 2. Confirm the exact Shopify App Store listing name and destination URL.
-3. Complete the Privacy Policy from the actual app implementation: requested Shopify scopes,
-   stored data, AI/service providers, hosting, analytics/logging, retention/deletion, and privacy webhooks.
-4. Confirm the final approved Terms and Disclaimer text.
+3. Keep the Privacy Policy, Terms of Service, and Disclaimers synchronized with the owner-approved source copy. The current Round 16 preview preserves the December 2, 2026 source text verbatim.
 5. Confirm that `catalogschema.com` is the canonical production domain and that HTTPS redirects
    and `www` handling match the hosting configuration.
 6. Confirm Cloudflare Pages is the actual hosting target before using `_headers` and

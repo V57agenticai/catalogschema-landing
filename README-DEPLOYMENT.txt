@@ -5,8 +5,8 @@ Pages
 - features.html: capabilities and workflow
 - pricing.html: credit packs and operation pricing
 - contact.html: support contact form
-- privacy.html: privacy policy structure (NOT READY TO PUBLISH; see below)
-- terms.html and disclaimer.html: standalone legal pages retained from current site content
+- privacy.html, terms.html, disclaimer.html: direct-access legal pages; footer links open matching shared modals
+- FAQ & Support plus all three legal notices are available as shared modals on every public page
 - sitemap.xml and robots.txt: basic crawl/discovery files
 - _headers: baseline Cloudflare Pages response headers
 - FOUNDATION-CHECKLIST.md: launch blockers and verification register
